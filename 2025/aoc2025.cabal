@@ -6,8 +6,8 @@ cabal-version: 2.2
 
 name:           aoc2025
 version:        0.1.0.0
-homepage:       https://github.com/liontiger23/aoc2025#readme
-bug-reports:    https://github.com/liontiger23/aoc2025/issues
+homepage:       https://github.com/liontiger23/adventofcode#readme
+bug-reports:    https://github.com/liontiger23/adventofcode/issues
 author:         Ivan Trepakov
 maintainer:     liontiger23@gmail.com
 copyright:      Copyright (c) 2025 Ivan Trepakov
@@ -16,7 +16,7 @@ build-type:     Simple
 
 source-repository head
   type: git
-  location: https://github.com/liontiger23/aoc2025
+  location: https://github.com/liontiger23/adventofcode
 
 library
   exposed-modules:

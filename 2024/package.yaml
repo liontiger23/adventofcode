@@ -1,6 +1,6 @@
 name:                aoc2024
 version:             0.1.0.0
-github:              "liontiger23/aoc2024"
+github:              "liontiger23/adventofcode"
 license:             BSD-3-Clause
 author:              "Ivan Trepakov"
 maintainer:          "liontiger23@gmail.com"
