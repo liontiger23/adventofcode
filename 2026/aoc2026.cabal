@@ -1,0 +1,58 @@
+cabal-version: 2.2
+
+-- This file has been generated from package.yaml by hpack version 0.38.1.
+--
+-- see: https://github.com/sol/hpack
+
+name:           aoc2026
+version:        0.1.0.0
+homepage:       https://github.com/liontiger23/adventofcode#readme
+bug-reports:    https://github.com/liontiger23/adventofcode/issues
+author:         Ivan Trepakov
+maintainer:     liontiger23@gmail.com
+copyright:      Copyright (c) 2026 Ivan Trepakov
+license:        BSD-3-Clause
+build-type:     Simple
+
+source-repository head
+  type: git
+  location: https://github.com/liontiger23/adventofcode
+
+library
+  exposed-modules:
+      DisjointSet
+      Lib
+      Puzzle1
+      Util
+  other-modules:
+      Paths_aoc2026
+  autogen-modules:
+      Paths_aoc2026
+  hs-source-dirs:
+      src
+  ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints
+  build-depends:
+      base >=4.7 && <5
+    , containers
+    , mtl
+    , parsec
+    , split
+  default-language: GHC2021
+
+executable aoc2026-exe
+  main-is: Main.hs
+  other-modules:
+      Paths_aoc2026
+  autogen-modules:
+      Paths_aoc2026
+  hs-source-dirs:
+      app
+  ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -threaded -rtsopts -with-rtsopts=-N
+  build-depends:
+      aoc2026
+    , base >=4.7 && <5
+    , containers
+    , mtl
+    , parsec
+    , split
+  default-language: GHC2021
