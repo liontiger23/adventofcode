@@ -5,8 +5,13 @@ module Puzzle1
     ) where
 
 import Util
+import Data.List (sort, group, sortOn)
+import Data.Maybe (mapMaybe)
 
 puzzle1 :: Int -> Solution Int
-puzzle1 1 = undefined
+puzzle1 1 = product . take 3 . reverse . mapMaybe safeHead . sortOn length . group . sort . parse
 puzzle1 2 = undefined
+
+parse :: [String] -> [Int]
+parse = map read
 
